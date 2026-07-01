@@ -7,7 +7,7 @@ license = "MIT"
 authors = [{ name = "Igor Serebryany", email = "igor47@moomers.org" }]
 requires-python = ">=3.13"
 dependencies = [
-    "fastapi>=0.115",
+    "fastapi>=0.138.2",
     "uvicorn[standard]>=0.34",
     "pydantic-settings>=2.7",
     "fastmcp>=3.4.2",
