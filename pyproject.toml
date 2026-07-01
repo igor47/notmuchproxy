@@ -18,7 +18,7 @@ dev = [
     "pytest>=8.3",
     "httpx>=0.28",
     "ruff>=0.11",
-    "pyright>=1.1.390",
+    "pyright>=1.1.411",
 ]
 
 [build-system]
